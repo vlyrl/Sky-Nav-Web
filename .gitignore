@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# User accounts (password hashes) — never commit
+users.json
+
+# Dependencies
+node_modules/
+
+# OS / editor cruft
+.DS_Store
+*.log
+npm-debug.log*
+
+# Claude Code local state
+.claude/
